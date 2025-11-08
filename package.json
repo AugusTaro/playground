@@ -1,0 +1,18 @@
+{
+  "name": "ts-playground",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "db:generate": "pnpm -C packages/db db:generate",
+    "db:migrate": "pnpm -C packages/db db:migrate",
+    "db:push": "pnpm -C packages/db db:push",
+    "db:studio": "pnpm -C packages/db db:studio"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

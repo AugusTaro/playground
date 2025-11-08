@@ -1,0 +1,32 @@
+{
+  "terminal.integrated.profiles.osx": {
+    "devcontainer (zsh)": {
+      "path": "/usr/bin/docker",
+      "args": [
+        "exec",
+        "-it",
+        "-u",
+        "node",
+        "-w",
+        "/workspace",
+        "my-play-ground-dev",
+        "/bin/zsh"
+      ],
+      "icon": "vm"
+    },
+    "devcontainer (bash)": {
+      "path": "/usr/bin/docker",
+      "args": [
+        "exec",
+        "-it",
+        "-u",
+        "node",
+        "-w",
+        "/workspace",
+        "my-play-ground-dev",
+        "/bin/bash"
+      ],
+      "icon": "vm"
+    }
+  }
+}
