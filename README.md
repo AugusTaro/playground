@@ -1,6 +1,6 @@
 # TypeScript Playground
 
-Hono + Drizzle ORM + Zod + React + Tailwind CSS で構築されたモダンなTypeScript Playgroundプロジェクトです。
+Hono + Drizzle ORM + Zod + React + Tailwind CSS で構築されたモダンなTypeScriptの遊び場です。
 
 ## 技術スタック
 
